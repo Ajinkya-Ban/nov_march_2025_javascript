@@ -1,0 +1,43 @@
+https://github.com/Ajinkya-Ban/nov_march_2025_ui.git
+ctrl + alt + l  --> code format
+
+
+ try{
+               var txtresult = parseInt(txtfirst) / parseInt(txtsecond)
+               document.getElementById("res").value = txtresult.toString();
+
+           }
+           catch(error){
+               console.error(error.toString());
+           }
+ =======================================================================================================================
+ String in js
+ ----------------------------
+Methods :
+--------------------
+1. Upper
+2. lower
+3. reverse
+4. length
+5. trim
+6. trimStart()
+7. trimEnd()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
